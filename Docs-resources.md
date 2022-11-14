@@ -1,5 +1,6 @@
 - Add a note into a jupyter markdown cell for rendering in html in a blue 'Note' box:
-    `.. note: <blah>`
+    `.. note: 
+     <blah>`
 
 - Tutorials: when you add one, update the list in both `tutorials.rst` and `Makefile`
 
